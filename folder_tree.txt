@@ -1,0 +1,108 @@
+🌳 Tree for: P:\04_Projects\SIH\dataset_microplastic
+│   └── .git/
+│   ├── │   └── config
+│   ├── │   └── description
+│   ├── │   └── HEAD
+│   ├── │   └── index
+│   ├── │   └── packed-refs
+│   │   └── hooks/
+│   │   ├── └── applypatch-msg.sample
+│   │   ├── └── commit-msg.sample
+│   │   ├── └── fsmonitor-watchman.sample
+│   │   ├── └── post-update.sample
+│   │   ├── └── pre-applypatch.sample
+│   │   ├── └── pre-commit.sample
+│   │   ├── └── pre-merge-commit.sample
+│   │   ├── └── pre-push.sample
+│   │   ├── └── pre-rebase.sample
+│   │   ├── └── pre-receive.sample
+│   │   ├── └── prepare-commit-msg.sample
+│   │   ├── └── push-to-checkout.sample
+│   │   ├── └── sendemail-validate.sample
+│   │   ├── └── update.sample
+│   │   └── info/
+│   │   ├── └── exclude
+│   │   └── logs/
+│   │   ├── │   └── HEAD
+│   │   │   └── refs/
+│   │   │   │   └── heads/
+│   │   │   │   ├── └── main
+│   │   │   │   └── remotes/
+│   │   │   │   │   └── origin/
+│   │   │   │   │   ├── └── HEAD
+│   │   └── objects/
+│   │   │   └── info/
+│   │   │   └── pack/
+│   │   │   ├── └── pack-8116473da3ce8782348ca845fdf3752fd140d341.idx
+│   │   │   ├── └── pack-8116473da3ce8782348ca845fdf3752fd140d341.pack
+│   │   │   ├── └── pack-8116473da3ce8782348ca845fdf3752fd140d341.rev
+│   │   └── refs/
+│   │   │   └── heads/
+│   │   │   ├── └── main
+│   │   │   └── remotes/
+│   │   │   │   └── origin/
+│   │   │   │   ├── └── HEAD
+│   │   │   └── tags/
+│   └── exported/
+│   │   └── annotation/
+│   │   │   └── ABS/
+│   │   │   └── Nylon/
+│   │   │   └── PE/
+│   │   │   └── PET/
+│   │   │   └── PS/
+│   │   │   └── PVC/
+│   │   └── images/
+│   │   │   └── ABS/
+│   │   │   └── Nylon/
+│   │   │   └── PE/
+│   │   │   └── PET/
+│   │   │   └── PS/
+│   │   │   └── PVC/
+│   └── imported/
+│   ├── └── ABS (2).zip
+│   ├── └── ABS (3).zip
+│   ├── └── ABS (4).zip
+│   ├── └── ABS (5).zip
+│   ├── └── ABS (6).zip
+│   ├── └── ABS.zip
+│   ├── └── Alldataset_annotation.zip
+│   ├── └── Annotation folder.PNG
+│   ├── └── Dataset folder.PNG
+│   ├── └── Nylon (2).zip
+│   ├── └── Nylon (3).zip
+│   ├── └── Nylon (4).zip
+│   ├── └── Nylon (5).zip
+│   ├── └── Nylon (6).zip
+│   ├── └── Nylon (7).zip
+│   ├── └── Nylon (8).zip
+│   ├── └── Nylon.zip
+│   ├── └── PE (2).zip
+│   ├── └── PE (3).zip
+│   ├── └── PE (4).zip
+│   ├── └── PE (5).zip
+│   ├── └── PE (6).zip
+│   ├── └── PE.zip
+│   ├── └── PET (2).zip
+│   ├── └── PET (3).zip
+│   ├── └── PET.zip
+│   ├── └── PS (2).zip
+│   ├── └── PS.zip
+│   ├── └── PVC (2).zip
+│   ├── └── PVC (3).zip
+│   ├── └── PVC (4).zip
+│   ├── └── PVC (5).zip
+│   ├── └── PVC (6).zip
+│   ├── └── PVC.zip
+│   ├── └── README.md
+│   └── test/
+│   ├── │   └── labels.cache
+│   │   └── images/
+│   │   └── labels/
+│   └── train/
+│   ├── │   └── labels.cache
+│   │   └── images/
+│   │   └── labels/
+│   └── valid/
+│   ├── │   └── labels.cache
+│   │   └── images/
+│   │   └── labels/

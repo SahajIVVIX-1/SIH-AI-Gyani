@@ -1,0 +1,6 @@
+train: P:/04_Projects/SIH/dataset_microplastic/train/images
+val: P:/04_Projects/SIH/dataset_microplastic/valid/images
+test: P:/04_Projects/SIH/dataset_microplastic/test/images
+
+nc: 6
+names: ["ABS", "Nylon", "PE", "PET", "PS", "PVC"]

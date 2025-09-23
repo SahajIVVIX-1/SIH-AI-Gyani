@@ -1,0 +1,4 @@
+lr0: 0.001 # initial learning rate
+momentum: 0.9 # momentum (only applies to SGD, not AdamW)
+weight_decay: 0.0005 # optimizer weight decay
+optimizer: AdamW # choose optimizer: SGD, Adam, AdamW, etc.
